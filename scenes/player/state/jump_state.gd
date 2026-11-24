@@ -40,7 +40,6 @@ enum JumpTypes {
 ## On enter apply jump velocity and squish effect.
 func enter(old_state: States) -> void:
 	super(old_state)
-	var direction = _get_movement_direction_input()
 	_jump_timer = _minimum_jump_time
 
 	_jump_type = _get_jump_type(old_state)
@@ -51,10 +50,13 @@ func enter(old_state: States) -> void:
 		JumpTypes.BIG:
 			parent.velocity.y = jump_velocity * _big_jump_modifier
 		JumpTypes.WALL:
+			var direction: float = parent.get_wall_normal().x * -1
 			var vector = Vector2(0, jump_velocity)
 			parent.velocity = vector.rotated(deg_to_rad(45 * direction)) * _wall_jump_modifier
 			
+			
 		JumpTypes.SIDE_FLIP:
+			var direction = _get_movement_direction_input()
 			var vector = Vector2(0, jump_velocity)
 			parent.velocity = vector.rotated(deg_to_rad(45 * direction)) * _side_flip_modifier
 			_flip(direction)
