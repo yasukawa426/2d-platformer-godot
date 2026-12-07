@@ -11,7 +11,7 @@ extends Node
 @onready var surface_label: Label = $"../DebugCanvasLayer/GridContainer/SurfaceLabel"
 
 ## Root node of this Scene (the player)
-var _parent: CharacterBody2D
+var _parent: Player
 
 ## Current active state.
 var current_state: PlayerState
