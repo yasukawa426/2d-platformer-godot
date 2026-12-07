@@ -27,6 +27,12 @@ You can move and shoot and stuff and die.
 - [ ] Add power ups. A mushroom will cause Mario to increase in size. Feel free to add stars or fire flowers as well.
 - [ ] Make your own sprites, sound effects, and music. Pay special attention to the artwork for repeating tiles, pattern should look good when repeated.
 - [ ] Add a life counter and level timer. Mario will die if the timer reaches zero before he finds the level exit.
+- [ ] draw multiple faces for the rectangle character:
+  - [ ] In love
+  - [X] Idle
+  - [X] Run (2) 
+  - [ ] Fall
+  - [ ] Jump
 
 ### Bonus
 
